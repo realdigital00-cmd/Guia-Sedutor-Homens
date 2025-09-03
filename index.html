@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Os Segredos Ocultos da Sedução dos Signos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0f0a1a;
+            color: #f1f1f1;
+            overflow-x: hidden;
+        }
+
+        .title-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .gradient-text {
+            background: linear-gradient(45deg, #d4af37, #a56ef7);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glow {
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+        }
+
+        .border-glow {
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+        }
+
+        .star {
+            position: absolute;
+            background-color: #fff;
+            border-radius: 50%;
+            animation: twinkle var(--duration) infinite ease-in-out;
+            opacity: 0;
+        }
+
+        @keyframes twinkle {
+            0% {
+                opacity: 0;
+            }
+            50% {
+                opacity: var(--opacity);
+            }
+            100% {
+                opacity: 0;
+            }
+        }
+
+        .sign-icon {
+            transition: all 0.3s ease;
+        }
+
+        .sign-icon:hover {
+            transform: scale(1.1);
+            filter: drop-shadow(0 0 5px rgba(212, 175, 55, 0.7));
+        }
+
+        .btn-pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(212, 175, 55, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
+            }
+        }
+
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+
+        .hover-scale:hover {
+            transform: scale(1.03);
+        }
+
+        /* Marquee animation */
+        .marquee {
+            display: inline-block;
+            white-space: nowrap;
+            animation: marquee 20s linear infinite;
+        }
+
+        @keyframes marquee {
+            0% {
+                transform: translateX(0%);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Background elements -->
+    <div id="stars-container" class="fixed top-0 left-0 w-full h-full pointer-events-none z-0"></div>
+
+    <!-- Main content -->
+    <div class="relative z-10">
+        <!-- Hero Section -->
+        <section
+            class="relative py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-purple-900/20 to-black"
+        >
+            <div class="max-w-5xl mx-auto text-center">
+                <div class="flex justify-center mb-6">
+                    <div
+                        class="bg-purple-900/50 border border-purple-700 rounded-full px-6 py-2"
+                    >
+                        <span class="text-gold-400 text-sm font-medium gradient-text"
+                            >EDIÇÃO LIMITADA</span
+                        >
+                    </div>
+                </div>
+
+                <h1 class="title-font text-4xl md:text-6xl font-bold mb-6 text-white glow">
+                    <span class="gradient-text">Os Segredos Ocultos</span><br />
+                    da Sedução dos Signos
+                </h1>
+
+                <p class="text-xl md:text-2xl text-purple-200 mb-10 max-w-3xl mx-auto">
+                    Descubra os
+                    <span class="font-semibold text-gold-400"
+                        >mistérios astrológicos</span
+                    >
+                    que farão você dominar a arte da sedução como nunca antes
+                </p>
+
+                <div
+                    class="flex flex-wrap justify-center gap-4 mb-16"
+                    aria-label="Ícones sutis de signos, estrelas e brilho"
+                >
+                    <div
+                        class="sign-icon bg-purple-900/50 border border-purple-700 rounded-full w-14 h-14 flex items-center justify-center"
+                        aria-hidden="true"
+                    >
+                        <i class="fas fa-star text-yellow-400 text-xl"></i>
+                    </div>
+                    <div
+                        class="sign-icon bg-purple-900/50 border border-purple-700 rounded-full w-14 h-14 flex items-center justify-center"
+                        aria-hidden="true"
+                    >
+                        <i class="fas fa-bolt text-yellow-400 text-xl"></i>
+                    </div>
+                    <div
+                        class="sign-icon bg-purple-900/50 border border-purple-700 rounded-full w-14 h-14 flex items-center justify-center"
+                        aria-hidden="true"
+                    >
+                        <i class="fas fa-moon text-yellow-400 text-xl"></i>
+                    </div>
+                    <div
+                        class="sign-icon bg-purple-900/50 border border-purple-700 rounded-full w-14 h-14 flex items-center justify-center"
+                        aria-hidden="true"
+                    >
+                        <i class="fas fa-heart text-yellow-400 text-xl"></i>
+                    </div>
+                </div>
+
+                <div class="flex justify-center mb-16">
+                    <div class="hover-scale overflow-hidden rounded-lg border-glow">
+                        <img
+                            src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/87923cf4-3ea2-4f26-a9af-d7fb680c2913.png"
+                            alt="Mulher misteriosa com véu dourado consultando um mapa astral luminoso em fundo escuro"
+                            class="w-full h-auto"
+                        />
+                    </div>
+                </div>
+
+                <a
+                    href="https://pay.kiwify.com.br/6uCLYcl"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-pulse bg-gradient-to-r from-purple-600 to-yellow-600 hover:from-purple-700 hover:to-yellow-700 text-white font-bold py-4 px-10 rounded-full text-lg transition-all duration-300 transform hover:scale-105 mb-10 inline-flex justify-center items-center gap-2"
+                    > <i class="fas fa-gem"></i> QUERO MEU GUIA AGORA</a
+                >
+
+                <!-- Scrolling ticker -->
+                <div
+                    class="overflow-hidden border-t border-b border-purple-900/50 py-3 mb-10"
+                    aria-hidden="true"
+                >
+                    <div class="marquee whitespace-nowrap text-purple-300">
+                        <span class="inline-block pr-20">
+                            <i class="fas fa-star text-yellow-400 mr-2"></i> Já
+                            utilizam este método •
+                            <i class="fas fa-star text-yellow-400 mx-2"></i> 5.821
+                            mulheres transformadas •
+                            <i class="fas fa-star text-yellow-400 mx-2"></i> Edição
+                            limitada •
+                            <i class="fas fa-star text-yellow-400 mx-2"></i>
+                            Disponível apenas por 24h •
+                        </span>
+                        <span class="inline-block pr-20">
+                            <i class="fas fa-star text-yellow-400 mr-2"></i> Já
+                            utilizam este método •
+                            <i class="fas fa-star text-yellow-400 mx-2"></i> 5.821
+                            mulheres transformadas •
+                            <i class="fas fa-star text-yellow-400 mx-2"></i> Edição
+                            limitada •
+                            <i class="fas fa-star text-yellow-400 mx-2"></i>
+                            Disponível apenas por 24h •
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section
+            class="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-black to-purple-900/10"
+        >
+            <div class="max-w-4xl mx-auto">
+                <h2
+                    class="title-font text-3xl md:text-4xl font-bold text-center mb-16 gradient-text"
+                >
+                    O Que Você Vai Descobrir <br />
+                    Neste Guia Exclusivo
+                </h2>
+
+                <div class="grid md:grid-cols-2 gap-10">
+                    <div
+                        class="bg-purple-900/20 border border-purple-800/50 p-6 rounded-xl hover-scale"
+                    >
+                        <div class="flex items-start mb-4">
+                            <div
+                                class="bg-purple-900/50 border border-purple-700 rounded-full w-12 h-12 flex items-center justify-center mr-4"
+                            >
+                                <i class="fas fa-heart text-yellow-400 text-lg"></i>
+                            </div>
+                            <h3 class="title-font text-xl font-semibold text-white">
+                                Desvende seus pontos
+                                <span class="gradient-text">mais sedutores</span>
+                            </h3>
+                        </div>
+                        <p class="text-purple-200">
+                            Saiba exatamente quais características do seu signo podem
+                            ser potencializadas para atrair qualquer pessoa.
+                        </p>
+                    </div>
+
+                    <div
+                        class="bg-purple-900/20 border border-purple-800/50 p-6 rounded-xl hover-scale"
+                    >
+                        <div class="flex items-start mb-4">
+                            <div
+                                class="bg-purple-900/50 border border-purple-700 rounded-full w-12 h-12 flex items-center justify-center mr-4"
+                            >
+                                <i class="fas fa-eye text-yellow-400 text-lg"></i>
+                            </div>
+                            <h3 class="title-font text-xl font-semibold text-white">
+                                Compreenda os <span class="gradient-text">desejos ocultos</span>
+                            </h3>
+                        </div>
+                        <p class="text-purple-200">
+                            Descubra o que realmente atrai cada signo e como usar esse
+                            conhecimento a seu favor.
+                        </p>
+                    </div>
+
+                    <div
+                        class="bg-purple-900/20 border border-purple-800/50 p-6 rounded-xl hover-scale"
+                    >
+                        <div class="flex items-start mb-4">
+                            <div
+                                class="bg-purple-900/50 border border-purple-700 rounded-full w-12 h-12 flex items-center justify-center mr-4"
+                            >
+                                <i class="fas fa-hand-spock text-yellow-400 text-lg"></i>
+                            </div>
+                            <h3 class="title-font text-xl font-semibold text-white">
+                                Técnicas <span class="gradient-text">exclusivas</span> para
+                                cada signo
+                            </h3>
+                        </div>
+                        <p class="text-purple-200">
+                            Aprenda abordagens específicas que funcionam melhor com cada
+                            tipo de personalidade astrológica.
+                        </p>
+                    </div>
+
+                    <div
+                        class="bg-purple-900/20 border border-purple-800/50 p-6 rounded-xl hover-scale"
+                    >
+                        <div class="flex items-start mb-4">
+                            <div
+                                class="bg-purple-900/50 border border-purple-700 rounded-full w-12 h-12 flex items-center justify-center mr-4"
+                            >
+                                <i class="fas fa-magic text-yellow-400 text-lg"></i>
+                            </div>
+                            <h3 class="title-font text-xl font-semibold text-white">
+                                Transforme seus encontros em experiências
+                                <span class="gradient-text">mágicas</span>
+                            </h3>
+                        </div>
+                        <p class="text-purple-200">
+                            Saiba como criar atmosferas e momentos perfeitos de acordo com
+                            a energia de cada signo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PDF Section -->
+        <section class="py-16 px-4 sm:px-6 lg:px-8 bg-black">
+            <div class="max-w-5xl mx-auto">
+                <div
+                    class="bg-gradient-to-tr from-purple-900/30 to-black border border-purple-900/50 rounded-xl p-8 md:p-10"
+                >
+                    <div class="flex flex-col md:flex-row gap-10 items-center">
+                        <div class="md:w-1/2 flex justify-center">
+                            <div class="relative hover-scale">
+                                <img
+                                    src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9a9b8fe7-4a74-49f6-9137-b9e3ef5a6371.png"
+                                    alt="Visualização do eBook 'Segredos da Sedução dos Signos' em tablet com capa luxuosa em preto, roxo e dourado"
+                                    class="rounded-lg border-glow w-full"
+                                />
+                                <div
+                                    class="absolute -bottom-4 -right-4 bg-yellow-500 text-black px-3 py-1 rounded-full font-bold text-sm"
+                                >
+                                    NOVO
+                                </div>
+                            </div>
+                        </div>
+                        <div class="md:w-1/2">
+                            <h3
+                                class="title-font text-2xl md:text-3xl font-bold text-white mb-6"
+                            >
+                                <span class="gradient-text">Guia Completo em PDF</span> para
+                                Todos <span class="gradient-text">11 Signos</span>
+                            </h3>
+                            <ul class="mb-8 space-y-3 text-purple-200">
+                                <li class="flex items-start">
+                                    <i
+                                        class="fas fa-check-circle text-yellow-400 mt-1 mr-3"
+                                    ></i>
+                                    <span>Acesso imediato após a compra</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i
+                                        class="fas fa-check-circle text-yellow-400 mt-1 mr-3"
+                                    ></i>
+                                    <span>Design premium e luxuoso</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i
+                                        class="fas fa-check-circle text-yellow-400 mt-1 mr-3"
+                                    ></i>
+                                    <span>Compatible con cualquier dispositivo</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i
+                                        class="fas fa-check-circle text-yellow-400 mt-1 mr-3"
+                                    ></i>
+                                    <span>Atualizações gratuitas para sempre</span>
+                                </li>
+                            </ul>
+                            <a
+                                href="https://pay.kiwify.com.br/6uCLYcl"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn-pulse bg-gradient-to-r from-purple-600 to-yellow-600 hover:from-purple-700 hover:to-yellow-700 text-white font-bold py-3 px-8 rounded-full text-lg transition-all duration-300 transform hover:scale-105 mt-4 mx-auto md:mx-0 inline-flex justify-center items-center gap-2"
+                                ><i class="fas fa-download"></i> QUERO MEU PDF AGORA</a
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Warning Section -->
+        <section
+            class="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-purple-900/20 to-black"
+        >
+            <div class="max-w-4xl mx-auto">
+                <div
+                    class="bg-red-900/20 border border-red-800 rounded-xl p-8 text-center"
+                >
+                    <div class="flex justify-center mb-6">
+                        <div
+                            class="bg-red-900/50 border border-red-700 rounded-full w-16 h-16 flex items-center justify-center"
+                        >
+                            <i class="fas fa-exclamation-triangle text-yellow-400 text-2xl"></i>
+                        </div>
+                    </div>
+                    <h3
+                        class="title-font text-2xl font-bold text-white mb-4"
+                    >
+                        <span class="gradient-text">CUIDADO:</span> VOCÊ PODE PERDER ESSA
+                        OPORTUNIDADE
+                    </h3>
+                    <p class="text-purple-200 mb-6">
+                        Esta edição especial estará disponível apenas por
+                        <span class="font-bold text-yellow-400">48 horas</span>. Após esse
+                        período, o guia voltará ao preço original ou será retirado da venda.
+                    </p>
+                    <p class="text-purple-200 mb-8">
+                        <span class="font-bold">Mais de 87% das pessoas</span> que veem esta
+                        página e não compram imediatamente, nunca retornam e perdem esta
+                        oportunidade única.
+                    </p>
+                    <a
+                        href="https://pay.kiwify.com.br/6uCLYcl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn-pulse bg-gradient-to-r from-purple-600 to-yellow-600 hover:from-purple-700 hover:to-yellow-700 text-white font-bold py
